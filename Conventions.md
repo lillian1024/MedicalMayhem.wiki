@@ -11,7 +11,7 @@ This wiki page contains a list of conventions used on this project.
 - - - doctorUtil/
 - - - - doctorUtil.c
 - - - - doctorUtil.h
-- - - <all sub files>
-- - <all other .c files containing a definition for main()>
+- - - all utils files
+- - all other .c files containing a definition for main()
 
 ***
